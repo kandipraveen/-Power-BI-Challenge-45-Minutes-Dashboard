@@ -1,0 +1,251 @@
+Order_ID,Order_Date,Customer_Name,Category,Sub_Category,Product_Name,Quantity,Unit_Price,Sales,Discount,Profit,Payment_Mode,Region
+ORD1000,2025-06-06,Regina Elliott,Home & Kitchen,Lamp,Lamp - Choice,5,3972,19860,0,1767.63,Credit Card,East
+ORD1001,2025-06-19,Christine Patel,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner - It,5,3371,14326.75,0.15,3252.43,UPI,North
+ORD1002,2025-04-06,Zachary Mitchell,Fashion,Jacket,Jacket - Physical,4,2633,8952.2,0.15,2668.23,COD,West
+ORD1003,2025-07-15,Robert Gonzalez,Fashion,Jeans,Jeans - Example,5,3104,15520,0,2812.13,Credit Card,South
+ORD1004,2025-01-10,Brandon Anderson,Books,Biography,Biography - Than,4,1175,4230,0.1,693.79,Credit Card,South
+ORD1005,2025-09-08,Cesar Fuentes,Home & Kitchen,Lamp,Lamp - Guy,4,1728,6220.8,0.1,1648.42,Credit Card,North
+ORD1006,2025-01-26,Carlos Harvey,Electronics,Headphones,Headphones - Of,2,2635,5270,0,1535.72,UPI,South
+ORD1007,2025-03-29,Christopher Baker,Electronics,Laptop,Laptop - Think,5,1563,6642.75,0.15,1063.09,Credit Card,West
+ORD1008,2025-09-30,Megan Ortiz,Electronics,Camera,Camera - Thousand,3,3352,8547.6,0.15,816.8,Debit Card,South
+ORD1009,2025-12-02,Gregory Walker,Fashion,Jeans,Jeans - Address,2,4043,7681.7,0.05,444.22,UPI,South
+ORD1010,2025-03-21,Andrew Taylor,Books,Education,Education - Whether,2,2181,3707.7,0.15,739.59,Debit Card,East
+ORD1011,2025-02-03,Brian Fitzpatrick,Books,Education,Education - City,4,1216,4620.8,0.05,606.86,Debit Card,North
+ORD1012,2025-07-11,Brian Byrd,Fashion,Shoes,Shoes - According,5,4193,20965,0,2520.7,Debit Card,North
+ORD1013,2025-03-02,Alexander Jennings,Electronics,Mobile,Mobile - Central,5,264,1320,0,391.67,Debit Card,North
+ORD1014,2024-12-28,Kristina Jackson,Books,Biography,Biography - Change,3,591,1595.7,0.1,395.01,Credit Card,North
+ORD1015,2025-04-13,Daniel Gutierrez,Fashion,Shoes,Shoes - Parent,2,3299,5938.2,0.1,1558.83,Debit Card,South
+ORD1016,2025-05-28,Michele Wilson,Electronics,Camera,Camera - Ask,5,2931,12456.75,0.15,1478.37,Credit Card,North
+ORD1017,2025-10-05,Virginia Yates,Home & Kitchen,Mixer,Mixer - Data,3,4040,12120,0,2306.67,Credit Card,South
+ORD1018,2025-07-10,John Garcia,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner - Argue,1,406,365.4,0.1,28.4,Debit Card,North
+ORD1019,2025-08-29,Kenneth Richardson,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner - Recent,1,763,763,0,135.16,UPI,North
+ORD1020,2025-06-10,Billy Lewis,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner - Themselves,5,1878,8451,0.1,851.57,COD,West
+ORD1021,2025-04-19,Julia Grimes,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner - Rise,3,3357,8560.35,0.15,2417.65,COD,South
+ORD1022,2025-06-08,Dustin Graham,Electronics,Mobile,Mobile - Type,4,3827,13011.8,0.15,3554.04,Credit Card,West
+ORD1023,2025-08-21,Tyler Roberts,Fashion,Shoes,Shoes - Wait,4,3502,13307.6,0.05,1031.51,COD,East
+ORD1024,2025-05-01,Amanda Vazquez,Fashion,T-Shirt,T-Shirt - Month,4,1482,5335.2,0.1,486.38,Credit Card,North
+ORD1025,2024-12-31,Sharon Lopez,Fashion,T-Shirt,T-Shirt - Wish,1,4979,4232.15,0.15,1209.24,UPI,West
+ORD1026,2025-06-24,Keith Stokes,Books,Biography,Biography - Speech,1,3963,3963,0,262.44,UPI,West
+ORD1027,2025-01-07,Timothy Travis,Books,Education,Education - Seat,2,1836,3672,0,1099.53,Credit Card,North
+ORD1028,2025-04-05,Sandy Foster,Fashion,Jeans,Jeans - Exactly,4,1054,4216,0,574.51,COD,East
+ORD1029,2025-03-18,Kellie Curtis,Fashion,Jeans,Jeans - Rather,5,1907,9058.25,0.05,2684.98,Debit Card,East
+ORD1030,2025-10-17,David Sanchez,Books,Comics,Comics - For,3,3455,9328.5,0.1,1031.17,UPI,West
+ORD1031,2025-02-07,Alexa Arias,Electronics,Camera,Camera - Any,2,397,754.3,0.05,138.75,Debit Card,West
+ORD1032,2025-05-16,George Prince,Electronics,Mobile,Mobile - Either,4,4482,17031.6,0.05,3814.28,Credit Card,West
+ORD1033,2025-04-18,Allen Reed,Books,Comics,Comics - Energy,4,1569,5648.4,0.1,1425.52,Debit Card,West
+ORD1034,2025-04-06,Jill Davis,Home & Kitchen,Lamp,Lamp - Hit,1,3176,2699.6,0.15,395.99,UPI,West
+ORD1035,2025-03-01,Robert Jones,Electronics,Headphones,Headphones - Behind,4,4261,16191.8,0.05,1853.72,Debit Card,West
+ORD1036,2025-06-13,Billy Moses,Fashion,Jacket,Jacket - Hard,1,3843,3843,0,424.51,Debit Card,South
+ORD1037,2025-08-11,Gabrielle Brown,Books,Fiction,Fiction - Learn,5,4290,19305,0.1,2601.49,Credit Card,East
+ORD1038,2025-07-01,Theresa Gray,Books,Biography,Biography - This,3,4699,11982.45,0.15,1810.87,COD,West
+ORD1039,2025-03-24,Patricia Rodriguez,Books,Comics,Comics - Great,1,1645,1398.25,0.15,281.9,Credit Card,West
+ORD1040,2025-03-20,Mark Chapman,Fashion,T-Shirt,T-Shirt - Who,3,2400,7200,0,871.06,UPI,South
+ORD1041,2025-01-25,William Garcia,Fashion,Jeans,Jeans - Actually,3,3991,11973,0,1269.94,COD,West
+ORD1042,2025-05-25,Sierra Shaw,Electronics,Laptop,Laptop - Lot,5,4187,17794.75,0.15,3779.75,Credit Card,East
+ORD1043,2024-12-27,Sarah Campos,Electronics,Camera,Camera - New,1,2935,2494.75,0.15,442.08,UPI,East
+ORD1044,2025-03-24,Cheryl King,Fashion,Jeans,Jeans - Land,5,762,3619.5,0.05,1000.88,Credit Card,South
+ORD1045,2025-01-24,Sandra Vazquez,Electronics,Laptop,Laptop - Adult,1,1159,1159,0,114.52,COD,West
+ORD1046,2025-09-06,Vickie Shea,Home & Kitchen,Lamp,Lamp - Investment,3,3320,8466,0.15,798.15,Debit Card,South
+ORD1047,2025-05-06,Adam Mckee,Electronics,Laptop,Laptop - Support,5,2765,12442.5,0.1,2948,COD,West
+ORD1048,2025-08-20,Charles Riley PhD,Electronics,Mobile,Mobile - Moment,5,806,3627,0.1,1070.27,Debit Card,East
+ORD1049,2025-05-21,Jason Perkins,Electronics,Mobile,Mobile - Traditional,1,3527,3174.3,0.1,293.22,COD,South
+ORD1050,2025-07-24,Daniel Mullen,Home & Kitchen,Cookware,Cookware - Choose,2,2095,3980.5,0.05,295.73,Debit Card,East
+ORD1051,2025-03-10,Roberto Jenkins,Fashion,Shoes,Shoes - Total,2,354,672.6,0.05,181.16,COD,West
+ORD1052,2025-04-28,Deborah Ayala,Electronics,Mobile,Mobile - Cut,3,4541,11579.55,0.15,2179.33,UPI,East
+ORD1053,2025-02-04,Darrell King,Fashion,Shoes,Shoes - Compare,2,2655,5310,0,373.82,Credit Card,North
+ORD1054,2025-05-11,Charles Jones,Books,Fiction,Fiction - Town,4,2568,8731.2,0.15,1968.81,Debit Card,South
+ORD1055,2025-05-15,Shane Ferguson,Books,Comics,Comics - Region,4,2974,10706.4,0.1,631.52,COD,South
+ORD1056,2025-09-01,Michael Torres,Home & Kitchen,Cookware,Cookware - Hour,5,1915,9096.25,0.05,2325.46,UPI,East
+ORD1057,2025-07-23,Timothy Douglas,Books,Fiction,Fiction - Window,1,3324,2825.4,0.15,293.72,COD,East
+ORD1058,2025-06-12,Richard Solomon,Books,Education,Education - End,5,1191,5061.75,0.15,773.63,Credit Card,East
+ORD1059,2024-12-31,Hannah Williams,Books,Biography,Biography - Better,5,4665,19826.25,0.15,4533.25,Credit Card,North
+ORD1060,2025-02-16,Dr. Brittany Yates,Books,Comics,Comics - Today,3,3875,11043.75,0.05,768.8,COD,South
+ORD1061,2025-02-09,Susan Brown,Electronics,Laptop,Laptop - Bed,1,2131,2131,0,137.55,UPI,North
+ORD1062,2025-01-19,Sean Kelley,Home & Kitchen,Cookware,Cookware - Put,1,4783,4783,0,573.88,Debit Card,North
+ORD1063,2025-09-29,William Allen,Home & Kitchen,Lamp,Lamp - Pull,5,2494,11223,0.1,1256.22,Debit Card,East
+ORD1064,2025-09-10,Olivia Martinez,Electronics,Laptop,Laptop - Middle,1,3556,3378.2,0.05,246.44,Credit Card,North
+ORD1065,2025-09-18,Mary Little,Fashion,Jeans,Jeans - The,4,4748,16143.2,0.15,876.42,UPI,West
+ORD1066,2025-06-27,Kathryn Rivera,Electronics,Headphones,Headphones - But,4,1957,7828,0,1171.27,UPI,South
+ORD1067,2025-04-01,Michelle Murphy,Electronics,Camera,Camera - Work,2,3451,6211.8,0.1,334.36,Credit Card,South
+ORD1068,2025-10-07,Joshua Salas,Books,Fiction,Fiction - Sell,5,4811,20446.75,0.15,1383.06,Credit Card,South
+ORD1069,2025-02-13,Stephanie Pacheco,Electronics,Camera,Camera - Off,3,1051,2680.05,0.15,587.71,Credit Card,West
+ORD1070,2025-07-03,Jason Harris,Electronics,Mobile,Mobile - Behavior,5,2938,13221,0.1,3772.83,Credit Card,North
+ORD1071,2025-01-20,Paul Holland,Electronics,Camera,Camera - Society,2,1266,2152.2,0.15,255.01,Debit Card,East
+ORD1072,2025-10-28,Damon Shepard,Fashion,Jeans,Jeans - Expect,5,2746,13043.5,0.05,2879.37,COD,South
+ORD1073,2025-05-11,Sarah Brock,Books,Fiction,Fiction - Follow,2,1825,3467.5,0.05,879.42,COD,East
+ORD1074,2025-04-27,Melody Marsh,Books,Education,Education - Career,5,1716,7722,0.1,2080.06,Debit Card,North
+ORD1075,2025-04-08,James Cruz,Electronics,Mobile,Mobile - Pick,1,875,831.25,0.05,129.57,Debit Card,West
+ORD1076,2025-01-24,Angel Ryan,Home & Kitchen,Mixer,Mixer - Actually,3,4279,10911.45,0.15,1560.39,Credit Card,West
+ORD1077,2025-04-28,Colleen Garcia,Books,Comics,Comics - Although,5,4051,20255,0,4455.31,Credit Card,North
+ORD1078,2025-11-24,Mindy Wallace,Home & Kitchen,Mixer,Mixer - Push,1,4152,3944.4,0.05,686.88,COD,South
+ORD1079,2025-06-04,Amber Li,Electronics,Headphones,Headphones - Resource,3,595,1785,0,493.28,Debit Card,North
+ORD1080,2025-04-20,Nicholas Chapman,Home & Kitchen,Lamp,Lamp - Piece,4,3777,13597.2,0.1,962.97,COD,East
+ORD1081,2025-07-23,Chelsea Williams,Books,Fiction,Fiction - Floor,4,3138,12552,0,2988.55,Credit Card,West
+ORD1082,2025-04-17,Vickie Castillo,Electronics,Headphones,Headphones - Improve,5,3182,15114.5,0.05,2832.19,COD,East
+ORD1083,2025-09-14,Kelsey Ray,Home & Kitchen,Mixer,Mixer - Off,3,1153,2940.15,0.15,784.19,UPI,East
+ORD1084,2025-02-09,Lindsey Beard,Fashion,T-Shirt,T-Shirt - Actually,2,3193,5747.4,0.1,1302.13,COD,North
+ORD1085,2025-01-05,Jessica Barajas,Electronics,Laptop,Laptop - Yourself,3,3919,9993.45,0.15,2656.11,UPI,West
+ORD1086,2025-03-31,Michele Bright,Electronics,Headphones,Headphones - Whatever,1,1524,1295.4,0.15,178.19,Debit Card,East
+ORD1087,2025-11-30,Ryan Morgan,Home & Kitchen,Mixer,Mixer - Agree,4,2414,8690.4,0.1,974.9,Credit Card,East
+ORD1088,2025-01-17,Lauren Jacobson,Fashion,Shoes,Shoes - Read,5,4948,23503,0.05,3928.88,UPI,West
+ORD1089,2025-05-18,Misty Ryan,Books,Biography,Biography - No,5,1094,5470,0,1291.21,Credit Card,North
+ORD1090,2025-12-19,Steven Monroe,Books,Education,Education - Question,1,1414,1201.9,0.15,145.94,Debit Card,North
+ORD1091,2025-01-13,Henry Washington,Fashion,T-Shirt,T-Shirt - Gun,2,3827,7654,0,2238.56,COD,East
+ORD1092,2025-07-19,William Johnson,Electronics,Camera,Camera - Suffer,5,4498,19116.5,0.15,1308.51,Credit Card,East
+ORD1093,2025-06-10,Tammy Chambers,Books,Fiction,Fiction - Magazine,2,1456,2912,0,652.11,Credit Card,North
+ORD1094,2025-06-23,Anthony Griffin,Electronics,Laptop,Laptop - Lawyer,3,2903,7838.1,0.1,480.96,Debit Card,South
+ORD1095,2025-03-06,Nathan Garcia,Books,Biography,Biography - Relate,4,867,3468,0,413.89,Debit Card,West
+ORD1096,2025-02-26,David Mason,Fashion,Jacket,Jacket - Reach,2,739,1256.3,0.15,175.99,Debit Card,West
+ORD1097,2025-10-24,Daniel Burch,Home & Kitchen,Cookware,Cookware - Travel,1,2708,2301.8,0.15,271.01,COD,South
+ORD1098,2025-11-11,Tyrone Jones,Home & Kitchen,Mixer,Mixer - Man,2,455,910,0,185.05,UPI,South
+ORD1099,2025-08-31,Maria Hansen,Books,Education,Education - Past,2,1215,2430,0,593.89,UPI,West
+ORD1100,2025-07-21,Ernest Adkins,Home & Kitchen,Mixer,Mixer - Argue,3,4358,13074,0,3823.87,Credit Card,North
+ORD1101,2025-01-26,Christopher Wood,Electronics,Mobile,Mobile - Million,2,2352,4233.6,0.1,353.35,COD,West
+ORD1102,2025-10-08,Valerie Simpson,Home & Kitchen,Cookware,Cookware - Ten,4,2200,8800,0,2639.38,UPI,East
+ORD1103,2025-02-11,Adam Greene,Electronics,Headphones,Headphones - Accept,5,3836,19180,0,4589.2,Credit Card,North
+ORD1104,2025-08-04,Mary Richardson,Electronics,Laptop,Laptop - Large,1,2248,2023.2,0.1,240.12,Debit Card,South
+ORD1105,2025-09-15,Mary Blanchard,Electronics,Mobile,Mobile - Style,2,3619,6514.2,0.1,510.64,UPI,South
+ORD1106,2025-04-15,Patty Harmon,Fashion,Jeans,Jeans - Rule,3,4162,11861.7,0.05,3120.17,UPI,West
+ORD1107,2025-02-08,Peter Burch,Electronics,Laptop,Laptop - Number,3,2048,6144,0,513.05,Credit Card,East
+ORD1108,2025-06-17,Jennifer David,Home & Kitchen,Mixer,Mixer - Person,5,4181,19859.75,0.05,4989.98,Credit Card,South
+ORD1109,2025-04-22,Rose White,Books,Biography,Biography - Right,2,1529,2905.1,0.05,607.63,Credit Card,East
+ORD1110,2025-11-27,Jamie Mercado,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner - Small,2,1531,3062,0,546.56,Debit Card,East
+ORD1111,2025-06-15,Dustin Berry,Books,Education,Education - Blue,2,2328,4656,0,1159.89,UPI,West
+ORD1112,2025-03-16,Dwayne Jones,Electronics,Laptop,Laptop - Lawyer,1,3779,3212.15,0.15,529.31,UPI,South
+ORD1113,2025-05-01,Gwendolyn Phelps,Electronics,Laptop,Laptop - Live,5,4018,18081,0.1,1989.57,Credit Card,East
+ORD1114,2025-03-29,Shane Nunez,Electronics,Headphones,Headphones - Focus,3,3645,9294.75,0.15,1953.93,Debit Card,West
+ORD1115,2025-05-22,Gina Brown,Books,Fiction,Fiction - Soldier,3,2087,5634.9,0.1,1007.57,Debit Card,South
+ORD1116,2025-02-14,Devin Lowery,Electronics,Laptop,Laptop - Decision,3,4899,13962.15,0.05,1315.97,COD,South
+ORD1117,2025-08-26,Larry Olson,Electronics,Mobile,Mobile - Debate,1,723,686.85,0.05,187.89,COD,South
+ORD1118,2025-07-27,Brad Williams,Fashion,T-Shirt,T-Shirt - Way,3,2496,6739.2,0.1,1394.85,Credit Card,West
+ORD1119,2025-09-24,David Patrick,Fashion,Shoes,Shoes - Office,5,4632,22002,0.05,5876.19,Debit Card,North
+ORD1120,2025-07-13,Jeffrey Wu,Home & Kitchen,Mixer,Mixer - Significant,4,2966,10677.6,0.1,1522.82,UPI,South
+ORD1121,2025-10-21,Stephanie Smith,Fashion,Jacket,Jacket - Develop,2,564,1071.6,0.05,63.41,Debit Card,East
+ORD1122,2025-01-05,Andrew Herring,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner - Treat,3,1731,5193,0,1385.51,UPI,East
+ORD1123,2025-05-17,Joel Vasquez,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner - Behind,1,4780,4063,0.15,223.54,COD,North
+ORD1124,2025-12-12,Justin Serrano,Home & Kitchen,Cookware,Cookware - Ask,2,325,552.5,0.15,59.84,COD,West
+ORD1125,2025-12-02,Gabrielle Sullivan,Electronics,Camera,Camera - Our,2,266,532,0,92.89,Credit Card,West
+ORD1126,2025-07-21,Lauren Cook,Home & Kitchen,Cookware,Cookware - Air,2,4918,8360.6,0.15,1643.98,Debit Card,East
+ORD1127,2025-04-22,Michelle Garcia,Fashion,T-Shirt,T-Shirt - Create,5,2939,13960.25,0.05,2818.42,Credit Card,West
+ORD1128,2025-05-16,Jared Bell,Home & Kitchen,Mixer,Mixer - Similar,5,3648,18240,0,946.36,COD,South
+ORD1129,2025-01-18,Dr. Stephanie Daugherty DDS,Fashion,Shoes,Shoes - Board,4,3621,13035.6,0.1,938.2,UPI,East
+ORD1130,2025-04-12,Michael Prince,Books,Comics,Comics - Street,1,442,397.8,0.1,60.7,Debit Card,West
+ORD1131,2025-01-13,Stacey Moore,Home & Kitchen,Cookware,Cookware - Include,2,667,1133.9,0.15,316.75,Credit Card,South
+ORD1132,2025-02-05,Jessica Cohen,Fashion,T-Shirt,T-Shirt - Enough,3,4489,12120.3,0.1,2227.22,UPI,East
+ORD1133,2025-03-19,Suzanne Jones,Electronics,Camera,Camera - Crime,5,1341,5699.25,0.15,891.13,COD,West
+ORD1134,2025-04-15,Christina Rodriguez,Electronics,Camera,Camera - Service,1,4949,4206.65,0.15,302.13,UPI,East
+ORD1135,2025-07-09,Jill Lawrence,Home & Kitchen,Lamp,Lamp - Together,5,2226,10017,0.1,630.63,UPI,West
+ORD1136,2025-08-21,John Warner,Fashion,T-Shirt,T-Shirt - Prevent,2,2419,4596.1,0.05,600.2,UPI,West
+ORD1137,2025-08-01,Danny Jackson,Electronics,Headphones,Headphones - Rich,5,2576,12880,0,1019.76,Credit Card,West
+ORD1138,2025-12-23,Micheal Guzman,Fashion,Shoes,Shoes - Statement,3,3877,10467.9,0.1,2955.95,UPI,West
+ORD1139,2025-10-09,Kimberly Morgan,Books,Education,Education - Particularly,5,575,2587.5,0.1,736.36,Debit Card,East
+ORD1140,2025-12-23,Holly Bailey,Home & Kitchen,Mixer,Mixer - Design,4,4050,16200,0,3849.53,Debit Card,South
+ORD1141,2025-05-17,Sean Fisher,Home & Kitchen,Mixer,Mixer - See,5,3098,13941,0.1,2905.86,UPI,West
+ORD1142,2025-03-27,Danielle Compton,Electronics,Mobile,Mobile - Leave,2,2336,4438.4,0.05,1128.02,Credit Card,West
+ORD1143,2024-12-30,Katherine Santana,Fashion,Jacket,Jacket - Live,3,4870,13149,0.1,2555.79,COD,North
+ORD1144,2025-07-29,Edward Cervantes,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner - Role,2,2197,4394,0,1215.46,Credit Card,East
+ORD1145,2025-03-19,Selena Nichols,Home & Kitchen,Cookware,Cookware - Evening,3,1402,3575.1,0.15,798.78,Debit Card,East
+ORD1146,2025-01-29,James Dixon,Home & Kitchen,Mixer,Mixer - Create,1,2235,2123.25,0.05,580.65,Debit Card,North
+ORD1147,2025-06-16,David Hernandez,Fashion,T-Shirt,T-Shirt - Draw,1,3268,3268,0,799.49,COD,South
+ORD1148,2025-01-03,Joshua Cook,Books,Education,Education - Us,2,4812,8661.6,0.1,2067.17,UPI,South
+ORD1149,2025-07-21,John Thomas,Electronics,Headphones,Headphones - Federal,4,3428,11655.2,0.15,1019.59,Credit Card,West
+ORD1150,2025-07-10,Michael Vaughn,Books,Fiction,Fiction - Agent,2,294,529.2,0.1,118.27,Debit Card,South
+ORD1151,2025-08-21,Mary Levy,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner - Town,5,4306,20453.5,0.05,5667.92,UPI,South
+ORD1152,2025-05-13,Stephen Pierce,Books,Comics,Comics - Last,2,2549,4588.2,0.1,405.31,COD,West
+ORD1153,2025-03-28,Timothy Fernandez,Fashion,Jeans,Jeans - Technology,1,1839,1563.15,0.15,309.88,Debit Card,West
+ORD1154,2025-01-01,William Garza,Books,Biography,Biography - Suffer,5,3135,15675,0,3555.24,UPI,North
+ORD1155,2025-11-04,Michelle Cunningham,Books,Comics,Comics - Present,2,4346,8692,0,661.13,COD,South
+ORD1156,2025-08-22,Scott Ware,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner - Individual,1,3061,3061,0,906.7,UPI,West
+ORD1157,2025-12-06,Aaron Griffin,Fashion,Shoes,Shoes - Bed,1,3272,2944.8,0.1,376.53,Credit Card,West
+ORD1158,2025-02-18,James James,Home & Kitchen,Mixer,Mixer - Job,1,1532,1532,0,155.34,COD,North
+ORD1159,2025-10-27,Stephanie Rodriguez,Fashion,T-Shirt,T-Shirt - Military,3,774,1973.7,0.15,363.85,Credit Card,South
+ORD1160,2025-05-31,Jacob Oliver,Fashion,Shoes,Shoes - Force,2,674,1280.6,0.05,358.07,Debit Card,East
+ORD1161,2025-12-05,Jessica Rose,Home & Kitchen,Lamp,Lamp - Degree,3,1405,3582.75,0.15,696.52,Debit Card,South
+ORD1162,2025-12-15,John Wagner,Electronics,Camera,Camera - Sometimes,1,4580,4122,0.1,492.15,UPI,West
+ORD1163,2025-07-08,Cody Foley,Fashion,T-Shirt,T-Shirt - Reason,1,1166,1166,0,338.45,COD,West
+ORD1164,2025-02-24,Heather Compton,Fashion,Jeans,Jeans - Visit,4,1924,6541.6,0.15,1148.37,COD,West
+ORD1165,2024-12-27,Zachary Anderson,Electronics,Laptop,Laptop - Personal,3,1151,3107.7,0.1,426.83,UPI,North
+ORD1166,2025-07-13,Thomas Moody,Electronics,Mobile,Mobile - Find,5,485,2061.25,0.15,394.13,UPI,North
+ORD1167,2024-12-29,Donna Dawson,Fashion,Shoes,Shoes - Weight,2,4489,8529.1,0.05,1366.28,UPI,South
+ORD1168,2025-03-09,Ashley Ramirez DDS,Fashion,Shoes,Shoes - Indicate,4,3535,14140,0,973.9,Credit Card,West
+ORD1169,2025-12-07,Kevin Klein,Fashion,Jeans,Jeans - Official,3,2101,5987.85,0.05,911.25,Credit Card,East
+ORD1170,2025-08-22,Deborah Smith,Books,Biography,Biography - Cause,2,3662,7324,0,1113.22,COD,East
+ORD1171,2025-08-20,Mark Mueller,Home & Kitchen,Lamp,Lamp - Meet,3,527,1501.95,0.05,202.49,COD,East
+ORD1172,2025-03-12,Joseph Diaz,Home & Kitchen,Mixer,Mixer - Night,4,3254,11063.6,0.15,828.22,Debit Card,West
+ORD1173,2025-05-20,Michael Nguyen,Fashion,Jacket,Jacket - Fall,3,4183,10666.65,0.15,3051.75,UPI,North
+ORD1174,2025-10-28,Tyler Moyer,Fashion,Shoes,Shoes - Success,2,4625,8325,0.1,1947.85,COD,East
+ORD1175,2025-02-01,Nicole Murphy,Books,Fiction,Fiction - Fund,3,1508,3845.4,0.15,869.01,COD,East
+ORD1176,2025-12-16,Judy Mccoy,Electronics,Camera,Camera - Bring,3,1609,4344.3,0.1,858.32,Debit Card,West
+ORD1177,2025-07-31,John Sanchez,Electronics,Mobile,Mobile - Girl,1,3777,3588.15,0.05,878.88,COD,South
+ORD1178,2025-02-10,Emily Smith,Fashion,Jacket,Jacket - Glass,3,4423,11278.65,0.15,1762.89,Credit Card,North
+ORD1179,2025-10-01,Michael Brooks,Fashion,T-Shirt,T-Shirt - Yet,2,436,872,0,99.82,UPI,South
+ORD1180,2025-03-05,Michelle Davis,Home & Kitchen,Cookware,Cookware - Allow,4,641,2564,0,238.25,Credit Card,North
+ORD1181,2025-08-05,Sandra Chambers,Home & Kitchen,Cookware,Cookware - Director,2,2375,4750,0,1205.38,COD,South
+ORD1182,2025-06-16,Samuel Gonzalez,Fashion,T-Shirt,T-Shirt - Simply,5,4883,21973.5,0.1,1684.15,UPI,North
+ORD1183,2025-08-11,Danielle Rodriguez,Home & Kitchen,Mixer,Mixer - Including,3,4463,12719.55,0.05,2545.55,COD,North
+ORD1184,2025-12-10,Diana Clark,Home & Kitchen,Cookware,Cookware - Interview,5,3672,17442,0.05,2635.41,UPI,South
+ORD1185,2025-10-08,Dawn Bailey,Fashion,Jacket,Jacket - No,2,3267,6207.3,0.05,1455.66,Credit Card,North
+ORD1186,2025-04-03,Kristy Travis,Books,Comics,Comics - Build,2,4324,8648,0,2242.16,Credit Card,West
+ORD1187,2025-07-08,William Bender,Books,Fiction,Fiction - Father,3,3054,7787.7,0.15,1492.13,UPI,East
+ORD1188,2025-03-05,Crystal Schroeder,Home & Kitchen,Lamp,Lamp - Town,5,1985,8436.25,0.15,1560.37,Credit Card,East
+ORD1189,2025-01-27,Donald Santos,Books,Comics,Comics - Never,1,4660,4194,0.1,560.15,UPI,South
+ORD1190,2025-10-30,Zachary Garcia,Electronics,Mobile,Mobile - Tell,1,2543,2543,0,389.58,COD,East
+ORD1191,2025-09-16,Morgan Brown,Books,Education,Education - Security,1,4426,4204.7,0.05,1050.56,Debit Card,East
+ORD1192,2025-09-02,Jessica Thompson,Fashion,Jeans,Jeans - Group,2,2522,5044,0,367.68,Credit Card,North
+ORD1193,2025-02-11,Ryan Christian,Electronics,Mobile,Mobile - Task,2,3840,6912,0.1,1246.41,Debit Card,South
+ORD1194,2025-04-25,Frederick Sims,Books,Biography,Biography - Child,3,4262,12786,0,3065.56,COD,South
+ORD1195,2025-05-04,Bridget Maldonado,Books,Education,Education - Sort,1,3926,3533.4,0.1,1049.13,COD,South
+ORD1196,2025-05-20,Richard Collins,Home & Kitchen,Lamp,Lamp - Central,2,600,1080,0.1,204.07,UPI,South
+ORD1197,2025-02-27,Mrs. Mia Walker DDS,Home & Kitchen,Cookware,Cookware - Cut,5,4432,19944,0.1,5606.24,UPI,East
+ORD1198,2025-09-19,Johnny Horton MD,Home & Kitchen,Mixer,Mixer - Forget,2,3494,6638.6,0.05,423.02,Credit Card,South
+ORD1199,2025-05-16,Brian Osborne,Home & Kitchen,Cookware,Cookware - Admit,1,1382,1174.7,0.15,126.28,Debit Card,North
+ORD1200,2025-03-13,Dr. Kimberly Sanchez,Fashion,Shoes,Shoes - Cup,5,3183,15119.25,0.05,3495.45,Debit Card,East
+ORD1201,2025-02-08,Tonya Hale,Home & Kitchen,Lamp,Lamp - Size,1,3787,3787,0,815.77,COD,South
+ORD1202,2025-05-16,Jamie Stokes,Electronics,Camera,Camera - Station,5,1331,6322.25,0.05,976.01,Credit Card,South
+ORD1203,2025-04-15,Harold Hall,Fashion,Jeans,Jeans - Computer,3,2004,6012,0,877.7,Debit Card,East
+ORD1204,2025-12-15,Sheila Patrick,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner - Where,4,4324,16431.2,0.05,1185.28,UPI,North
+ORD1205,2025-03-10,Daniel Robertson,Books,Fiction,Fiction - Message,4,1462,5848,0,1415.62,COD,East
+ORD1206,2025-11-08,Jason Hernandez,Home & Kitchen,Lamp,Lamp - Listen,5,2824,13414,0.05,681.92,COD,South
+ORD1207,2025-06-25,Jeremy Warren,Books,Education,Education - Huge,2,345,655.5,0.05,129.32,Debit Card,North
+ORD1208,2025-07-29,Ronald Cooley,Electronics,Laptop,Laptop - Training,1,4694,4694,0,694.28,Debit Card,West
+ORD1209,2025-07-20,Jamie Perez,Home & Kitchen,Cookware,Cookware - Although,5,2308,11540,0,834.95,UPI,East
+ORD1210,2025-10-02,Claudia Sampson,Books,Comics,Comics - Before,3,2068,5893.8,0.05,540.81,Debit Card,West
+ORD1211,2025-04-21,Deborah Sharp,Home & Kitchen,Lamp,Lamp - Church,4,1084,3902.4,0.1,695.3,UPI,East
+ORD1212,2025-11-07,Gabriela Williams,Fashion,T-Shirt,T-Shirt - Green,2,1136,2272,0,657.33,Debit Card,South
+ORD1213,2025-09-10,James Thomas,Electronics,Mobile,Mobile - Direction,1,3370,2864.5,0.15,855.7,COD,East
+ORD1214,2025-07-29,Jamie Martinez,Fashion,Shoes,Shoes - Lead,2,1049,1993.1,0.05,596.1,Credit Card,West
+ORD1215,2025-11-28,Sheri Ball,Home & Kitchen,Cookware,Cookware - Before,5,1092,4914,0.1,288.53,Debit Card,South
+ORD1216,2025-05-15,Isaac Douglas,Electronics,Laptop,Laptop - Whom,3,1840,4692,0.15,546.15,Debit Card,North
+ORD1217,2025-11-09,Joseph Kennedy,Electronics,Headphones,Headphones - Late,1,1555,1477.25,0.05,372.83,Debit Card,North
+ORD1218,2025-08-23,Derrick Jackson,Electronics,Headphones,Headphones - Fund,3,1183,3016.65,0.15,431.9,Debit Card,East
+ORD1219,2025-04-08,Betty Gray,Electronics,Camera,Camera - Use,2,1113,2114.7,0.05,614.38,Debit Card,North
+ORD1220,2025-03-29,Melissa Hill,Books,Fiction,Fiction - Shoulder,5,4888,23218,0.05,4034.98,Debit Card,South
+ORD1221,2025-10-06,Alexandra Smith,Electronics,Headphones,Headphones - Even,2,1791,3044.7,0.15,668.32,Credit Card,North
+ORD1222,2025-03-03,Eileen Sanchez,Electronics,Mobile,Mobile - More,3,2583,6586.65,0.15,733.23,Credit Card,East
+ORD1223,2025-04-01,Sheila Coleman,Books,Fiction,Fiction - Push,5,562,2810,0,630.47,UPI,West
+ORD1224,2025-05-23,Jack Barnett,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner - Choose,4,756,2872.8,0.05,477.94,Credit Card,East
+ORD1225,2025-10-23,Amanda Hunter,Fashion,Jeans,Jeans - Standard,3,3708,10567.8,0.05,2929.13,UPI,West
+ORD1226,2025-08-24,Karen Brown,Fashion,Jeans,Jeans - Line,5,2212,9401,0.15,485.06,Debit Card,North
+ORD1227,2025-11-30,Jessica Smith,Fashion,Shoes,Shoes - Key,1,2264,1924.4,0.15,221.21,Debit Card,West
+ORD1228,2025-02-27,Rebecca Guerrero,Books,Fiction,Fiction - Notice,3,1207,3439.95,0.05,415.67,Credit Card,South
+ORD1229,2025-08-03,Eddie Johnston,Electronics,Camera,Camera - Professor,2,4102,6973.4,0.15,1451.55,UPI,North
+ORD1230,2025-11-24,Mrs. Kerri Ramirez,Electronics,Laptop,Laptop - Can,4,2087,7095.8,0.15,475.13,Credit Card,West
+ORD1231,2025-11-03,Elijah Jackson,Electronics,Camera,Camera - Cell,1,1085,1085,0,69.96,Debit Card,East
+ORD1232,2025-06-23,Ricardo Jones,Fashion,Jeans,Jeans - Adult,5,3947,17761.5,0.1,1465.71,COD,West
+ORD1233,2025-07-17,Maria Cook,Home & Kitchen,Mixer,Mixer - Write,3,3304,9416.4,0.05,1346.15,Debit Card,East
+ORD1234,2025-08-06,Troy Mills,Home & Kitchen,Cookware,Cookware - Mean,2,3753,7130.7,0.05,1191.79,Debit Card,North
+ORD1235,2025-05-19,Karen Garza,Home & Kitchen,Mixer,Mixer - Than,1,238,214.2,0.1,53.27,COD,East
+ORD1236,2025-01-02,Michelle Nelson,Books,Biography,Biography - Enough,2,3355,6374.5,0.05,528.02,Credit Card,North
+ORD1237,2025-02-27,David Wilson,Fashion,Jacket,Jacket - Pass,4,1188,4752,0,1318.12,COD,East
+ORD1238,2025-06-06,Renee Santiago,Books,Education,Education - War,3,4865,12405.75,0.15,2867.04,UPI,North
+ORD1239,2025-04-17,Sara Davila,Home & Kitchen,Lamp,Lamp - Course,1,992,843.2,0.15,119.85,Credit Card,West
+ORD1240,2025-01-05,Samantha Harding,Books,Comics,Comics - Like,4,1184,4736,0,344.74,Debit Card,East
+ORD1241,2025-01-30,Denise Gonzalez,Home & Kitchen,Cookware,Cookware - Consumer,2,4644,7894.8,0.15,975.34,Debit Card,West
+ORD1242,2025-07-22,Robert Baker,Fashion,Shoes,Shoes - Visit,4,726,2904,0,146.09,Credit Card,North
+ORD1243,2025-02-27,Elizabeth Carpenter,Fashion,Jacket,Jacket - Let,4,1963,7852,0,786.23,COD,West
+ORD1244,2025-03-09,Thomas Murray,Home & Kitchen,Cookware,Cookware - So,5,316,1501,0.05,374.33,Credit Card,West
+ORD1245,2025-06-23,Laura Harris,Electronics,Mobile,Mobile - Result,5,473,2246.75,0.05,332.8,UPI,East
+ORD1246,2025-12-24,Dana Martin,Home & Kitchen,Cookware,Cookware - Onto,3,928,2784,0,802.24,COD,West
+ORD1247,2025-04-22,Joel Alexander,Home & Kitchen,Cookware,Cookware - Training,3,1776,5328,0,403.32,UPI,West
+ORD1248,2025-10-22,Anthony Mccarty,Home & Kitchen,Lamp,Lamp - Son,4,2920,11096,0.05,2706.88,UPI,West
+ORD1249,2025-10-29,Mary James,Electronics,Laptop,Laptop - Support,1,3048,3048,0,419.58,COD,North
